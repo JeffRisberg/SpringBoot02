@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cil.dataflow.orchestrator.WorkflowServiceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-05-04T22:52:53" hostname="AAUSC02G92DAMD6R" time="0.423">
+  <properties/>
+  <testcase name="listAll_shouldReturnAllDefinitions()" classname="com.cil.dataflow.orchestrator.WorkflowServiceTest" time="0.391"/>
+  <testcase name="getById_shouldThrowWhenNotFound()" classname="com.cil.dataflow.orchestrator.WorkflowServiceTest" time="0.004"/>
+  <testcase name="create_shouldThrowWhenIdAlreadyExists()" classname="com.cil.dataflow.orchestrator.WorkflowServiceTest" time="0.002"/>
+  <testcase name="create_shouldPersistAndReturnDefinition()" classname="com.cil.dataflow.orchestrator.WorkflowServiceTest" time="0.023"/>
+  <system-out><![CDATA[15:52:53.535 [Test worker] INFO com.cil.dataflow.orchestrator.service.WorkflowService -- Created workflow definition 'test-flow-001'
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

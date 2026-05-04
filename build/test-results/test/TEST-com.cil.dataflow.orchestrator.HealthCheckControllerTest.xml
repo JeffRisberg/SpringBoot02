@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cil.dataflow.orchestrator.HealthCheckControllerTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-05-04T22:52:51" hostname="AAUSC02G92DAMD6R" time="1.023">
+  <properties/>
+  <testcase name="health_degraded_returns200WithDegradedStatus()" classname="com.cil.dataflow.orchestrator.HealthCheckControllerTest" time="0.98"/>
+  <testcase name="health_temporalDown_returns503WithDownStatus()" classname="com.cil.dataflow.orchestrator.HealthCheckControllerTest" time="0.004"/>
+  <testcase name="readiness_degraded_returnsReady200()" classname="com.cil.dataflow.orchestrator.HealthCheckControllerTest" time="0.004"/>
+  <testcase name="health_databaseDown_returns503WithDownStatus()" classname="com.cil.dataflow.orchestrator.HealthCheckControllerTest" time="0.003"/>
+  <testcase name="liveness_alwaysReturns200_noDepsChecked()" classname="com.cil.dataflow.orchestrator.HealthCheckControllerTest" time="0.006"/>
+  <testcase name="readiness_allUp_returnsReady200()" classname="com.cil.dataflow.orchestrator.HealthCheckControllerTest" time="0.002"/>
+  <testcase name="readiness_down_returnsNotReady503()" classname="com.cil.dataflow.orchestrator.HealthCheckControllerTest" time="0.002"/>
+  <testcase name="health_allUp_returns200()" classname="com.cil.dataflow.orchestrator.HealthCheckControllerTest" time="0.01"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/Users/jeff/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.13/979ce25f7d3096a2e82214ba7dc972a05ce7a171/byte-buddy-agent-1.14.13.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

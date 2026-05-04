@@ -1,0 +1,1 @@
+// Minimal aggregate root for Docker builds (only :common and :workflow-orchestrator).

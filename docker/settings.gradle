@@ -1,0 +1,4 @@
+rootProject.name = 'DataFlowExecutor'
+
+include 'common'
+include 'workflow-orchestrator'

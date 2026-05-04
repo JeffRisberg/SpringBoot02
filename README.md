@@ -12,4 +12,4 @@ POST /api/workflows/sample/load - load built-in sample workflow
 
 ## Quick start
 
-./gradlew :workflow-orchestrator:bootRun
+./gradlew bootRun

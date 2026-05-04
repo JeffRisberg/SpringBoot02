@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.cil.dataflow.orchestrator.HealthCheckServiceTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-05-04T22:52:52" hostname="AAUSC02G92DAMD6R" time="0.623">
+  <properties/>
+  <testcase name="check_temporalAndDbUp_overallUp()" classname="com.cil.dataflow.orchestrator.HealthCheckServiceTest" time="0.596"/>
+  <testcase name="check_temporalDown_overallDown()" classname="com.cil.dataflow.orchestrator.HealthCheckServiceTest" time="0.01"/>
+  <testcase name="check_databaseDown_overallDown()" classname="com.cil.dataflow.orchestrator.HealthCheckServiceTest" time="0.004"/>
+  <testcase name="check_bothDown_overallDown()" classname="com.cil.dataflow.orchestrator.HealthCheckServiceTest" time="0.004"/>
+  <testcase name="check_responseContainsTimestampAndVersion()" classname="com.cil.dataflow.orchestrator.HealthCheckServiceTest" time="0.005"/>
+  <system-out><![CDATA[15:52:52.990 [Test worker] WARN com.cil.dataflow.orchestrator.health.HealthCheckService -- [HealthCheck] Temporal probe failed: connection refused
+15:52:52.998 [Test worker] WARN com.cil.dataflow.orchestrator.health.HealthCheckService -- [HealthCheck] Database probe failed: db unavailable
+15:52:53.003 [Test worker] WARN com.cil.dataflow.orchestrator.health.HealthCheckService -- [HealthCheck] Temporal probe failed: temporal down
+15:52:53.003 [Test worker] WARN com.cil.dataflow.orchestrator.health.HealthCheckService -- [HealthCheck] Database probe failed: db down
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
